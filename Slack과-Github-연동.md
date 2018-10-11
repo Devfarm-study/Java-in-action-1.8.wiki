@@ -46,4 +46,4 @@
 
 ![slack_github_9.png](images/slack_github_9.PNG)
 
-### 6. 채널에 /github subscribe list 입력하여 정상 등록 확인
+### 6. 채널에 /github subscribe list 입력하여 정상 등록 확인 or "Subscribed #java-in-action to Devfarm-study/Java-in-action-1.8" 가 표시 됬는지 확인
