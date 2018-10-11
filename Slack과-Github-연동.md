@@ -29,9 +29,21 @@
 
 ## Slack에 Git Noti 받기
 ### 1. 전달받고자 하는 채널에서 "/github subscribe **"를 입력
-(**는 github 주소, https://github.com/Devfarm-study/Java-in-action-1.8.git)
+(**는 github repository 주소, Devfarm-study/Java-in-action-1.8.git)
 
-### 2. 다음과 같은 알림이 뜨면 성공적으로 연동 완료
+### 2. 다음과 같은 알림에서 Connect GitHub account 버튼 클릭
 
 ![slack_github_6.png](images/slack_github_6.png)
 
+### 3. 추가하고자하느 Organization 선택
+![slack_github_7.png](images/slack_github_7.png)
+
+### 4. 옵션 설정 후, 인스톨 버튼 클릭 (defalut - All repositories)
+
+![slack_github_8.png](images/slack_github_8.png)
+
+### 5. 패스워드 입력
+
+![slack_github_9.png](images/slack_github_9.png)
+
+### 6. 채널에 /github subscribe list 입력하여 정상 등록 확인
