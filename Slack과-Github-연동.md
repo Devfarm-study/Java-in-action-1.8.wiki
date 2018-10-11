@@ -40,10 +40,10 @@
 
 ### 4. 옵션 설정 후, 인스톨 버튼 클릭 (defalut - All repositories)
 
-![slack_github_8.png](images/slack_github_8.png)
+![slack_github_8.png](images/slack_github_8.PNG)
 
 ### 5. 패스워드 입력
 
-![slack_github_9.png](images/slack_github_9.png)
+![slack_github_9.png](images/slack_github_9.PNG)
 
 ### 6. 채널에 /github subscribe list 입력하여 정상 등록 확인
